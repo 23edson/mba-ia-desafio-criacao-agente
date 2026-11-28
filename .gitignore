@@ -1,3 +1,13 @@
 .env
 .venv/
+.adk/
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.db
+*.db-shm
+*.db-wal
+*-wal
+*-shm
+*.sqlite*
